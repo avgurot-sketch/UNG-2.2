@@ -1,0 +1,210 @@
+{
+  "access_points": [
+    {
+      "model_name": "DAP-2662",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 5.0,
+      "description": "Concurrent Dual Band AC1200"
+    },
+    {
+      "model_name": "DAP-2682",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 23.0,
+      "antenna_gain": 6.0,
+      "description": "Concurrent Dual Band AC1750"
+    },
+    {
+      "model_name": "DAP-2612",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 4.0,
+      "description": "Concurrent Dual Band AC1300"
+    },
+    {
+      "model_name": "DAP-3662",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 27.0,
+      "antenna_gain": 8.0,
+      "description": "Concurrent Dual Band AC1750 Pro"
+    },
+    {
+      "model_name": "DAP-2562",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 5.0,
+      "description": "Concurrent Dual Band AC1200 Wave 2"
+    },
+    {
+      "model_name": "DAP-3712",
+      "manufacturer": "D-Link",
+      "bands": ["5GHz"],
+      "type": "Outdoor",
+      "max_power": 24.0,
+      "antenna_gain": 10.0,
+      "description": "Single Band AC1200 Outdoor"
+    },
+    {
+      "model_name": "DAP-3722",
+      "manufacturer": "D-Link",
+      "bands": ["5GHz"],
+      "type": "Outdoor",
+      "max_power": 26.0,
+      "antenna_gain": 14.0,
+      "description": "Single Band AC2600 Outdoor"
+    },
+    {
+      "model_name": "DAP-3695",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Outdoor",
+      "max_power": 24.0,
+      "antenna_gain": 8.0,
+      "description": "Concurrent Dual Band AC1900 Outdoor"
+    },
+    {
+      "model_name": "DWL-2600AP",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 4.0,
+      "description": "Single Band N300"
+    },
+    {
+      "model_name": "DWL-6600AP",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 23.0,
+      "antenna_gain": 6.0,
+      "description": "Concurrent Dual Band AC1200"
+    },
+    {
+      "model_name": "DWL-6700AP",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 26.0,
+      "antenna_gain": 7.0,
+      "description": "Concurrent Dual Band AC1800"
+    },
+    {
+      "model_name": "DWL-8610AP",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 27.0,
+      "antenna_gain": 8.0,
+      "description": "Concurrent Dual Band AC2600"
+    },
+    {
+      "model_name": "DIR-825",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 17.0,
+      "antenna_gain": 5.0,
+      "description": "Router AC1200"
+    },
+    {
+      "model_name": "DIR-878",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 7.0,
+      "description": "Router AC1900"
+    },
+    {
+      "model_name": "DIR-882",
+      "manufacturer": "D-Link",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 23.0,
+      "antenna_gain": 8.0,
+      "description": "Router AC2600"
+    },
+    {
+      "model_name": "Generic N300",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 3.0,
+      "description": "Generic Single Band N300"
+    },
+    {
+      "model_name": "Generic AC1200",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 20.0,
+      "antenna_gain": 5.0,
+      "description": "Generic Dual Band AC1200"
+    },
+    {
+      "model_name": "Generic AC1750",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 23.0,
+      "antenna_gain": 6.0,
+      "description": "Generic Dual Band AC1750"
+    },
+    {
+      "model_name": "Generic AC2100",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 26.0,
+      "antenna_gain": 8.0,
+      "description": "Generic Dual Band AC2100"
+    },
+    {
+      "model_name": "Generic Wi-Fi 6 AX1800",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 23.0,
+      "antenna_gain": 5.0,
+      "description": "Generic Wi-Fi 6 Dual Band"
+    },
+    {
+      "model_name": "Generic Wi-Fi 6 AX3000",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz", "5GHz"],
+      "type": "Indoor",
+      "max_power": 26.0,
+      "antenna_gain": 6.0,
+      "description": "Generic Wi-Fi 6 Dual Band"
+    },
+    {
+      "model_name": "Generic Wi-Fi 6E AX6600",
+      "manufacturer": "Generic",
+      "bands": ["2.4GHz", "5GHz", "6GHz"],
+      "type": "Indoor",
+      "max_power": 27.0,
+      "antenna_gain": 8.0,
+      "description": "Generic Wi-Fi 6E Tri-Band"
+    }
+  ],
+  "channels": {
+    "2.4GHz": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+    "5GHz": [36, 40, 44, 48, 52, 56, 60, 64, 100, 104, 108, 112, 116, 120, 124, 128, 132, 136, 140, 144, 149, 153, 157, 161, 165]
+  },
+  "bandwidth_options": {
+    "2.4GHz": [20, 40],
+    "5GHz": [20, 40, 80, 160]
+  }
+}
